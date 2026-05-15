@@ -1,0 +1,514 @@
+[
+{
+    "1681725786.536857-1681725796.536857": {
+        "gq_most_active_host_based_on_conns": {
+            "192.168.1.118": 4
+        },
+        "gq_cq_connection_count_total": 6,
+        "gq_cq_connection_count_total_diff": 6,
+        "gq_cq_connection_queues_length_mean": 9.5,
+        "gq_cq_connection_queues_length_median": 6.0,
+        "gq_cq_connection_queues_length_sum_iteration": 57,
+        "gq_protocol_queue_distribution_overall_percent": {
+            "tcp": 62.96,
+            "udp": 37.04
+        },
+        "gq_protocol_distribution_l4_below_percent": {
+            "tcp": 62.96,
+            "udp": 37.04
+        },
+        "gq_protocol_distribution_l5_plus_percent": {},
+        "gq_shortest_queue": {
+            "192.168.1.1": 12
+        },
+        "gq_longest_queue": {
+            "tcp": 51
+        },
+        "gq_mean_protocol_queue_length": 40.5,
+        "gq_protocol_queue_length_variance": 220.5,
+        "gq_protocol_queue_length_entropy": 0.9509560484549724,
+        "gq_median_protocol_queue_length": 40.5,
+        "gq_mean_host_queue_length": 28.5,
+        "gq_median_host_queue_length": 28.5,
+        "gq_host_queue_length_variance": 544.5,
+        "gq_host_queue_length_entropy": 0.7424875695421236,
+        "gq_most_active_host_based_on_pkts": {
+            "host": "192.168.1.118",
+            "packet_count": 45
+        },
+        "gq_mean_queue_length": 43.8,
+        "gq_median_queue_length": 45,
+        "gq_active_router_count": 5,
+        "gq_popped_pkts_iteration": 219,
+        "gq_popped_pkts_cumulative": 219,
+        "gq_total_cache_len": 14,
+        "gq_active_router_in_cache_count": 5,
+        "gq_host_count": 2,
+        "gq_protocol_queue_count": 2,
+        "gq_non_protocol_non_host_queues": 1,
+        "gq_protocol_queue_count_layer_4_below": 2,
+        "gq_protocol_queue_count_layer_5_plus": 0,
+        "gq_most_active_protocol_layer_4_below": "tcp",
+        "gq_most_active_protocol_layer_5_plus": null,
+        "gq_mean_priority": 0.19999999999999998,
+        "gq_median_priority": 0.2054794520547945,
+        "gq_highest_priority": {
+            "universal": 0.3698630136986301
+        },
+        "gq_lowest_priority": {
+            "192.168.1.1": 0.0547945205479452
+        },
+        "gq_host_count_diff": 2,
+        "gq_protocol_queue_count_diff": 2,
+        "gq_protocol_queue_count_layer_4_below_diff": 2,
+        "gq_protocol_queue_count_layer_5_plus_diff": 0,
+        "gq_growth_rates": {
+            "universal": 0,
+            "192.168.1.118": 0,
+            "192.168.1.1": 0,
+            "udp": 0,
+            "tcp": 0
+        },
+        "gq_growth_rates_percentage": {
+            "universal": 0,
+            "192.168.1.118": 0,
+            "192.168.1.1": 0,
+            "udp": 0,
+            "tcp": 0
+        },
+        "gq_mean_growth_rate": 0,
+        "gq_median_growth_rate": 0
+    },
+    "1681725786.536857-1681725796.536857 + 192.168.1.1": {
+        "sq_identifier": "192.168.1.1",
+        "sq_host_or_protocol_queue": "host",
+        "sq_queue_length": 12,
+        "sq_priority": 0.0547945205479452,
+        "sq_popped_pkts": 12,
+        "sq_cq_connection_queues_length_sum_iteration": 12,
+        "sq_cq_connection_queues_length_median": 6.0,
+        "sq_cq_connection_queues_length_mean": 6,
+        "sq_connection_count": 2,
+        "sq_connection_type_counts": {
+            "udp": 2
+        },
+        "sq_most_active_protocols": {
+            "udp": 2
+        },
+        "sq_connection_count_diff": 2,
+        "sq_relative_queue_length": 0.27397260273972607,
+        "sq_relative_connection_queue_length": 1.263157894736842,
+        "sq_relative_mean_conn_queue_length": 0.631578947368421,
+        "sq_relative_median_conn_queue_length": 1.263157894736842,
+        "sq_relative_connection_count": 0.3333333333333333,
+        "sq_relative_priority": 0.273972602739726,
+        "sq_relative_host_queue_length": 0.42105263157894735
+    },
+    "1681725786.536857-1681725796.536857 + 192.168.1.118": {
+        "sq_identifier": "192.168.1.118",
+        "sq_host_or_protocol_queue": "host",
+        "sq_queue_length": 45,
+        "sq_priority": 0.2054794520547945,
+        "sq_popped_pkts": 45,
+        "sq_cq_connection_queues_length_sum_iteration": 45,
+        "sq_cq_connection_queues_length_median": 6.0,
+        "sq_cq_connection_queues_length_mean": 11.25,
+        "sq_connection_count": 4,
+        "sq_connection_type_counts": {
+            "udp": 3,
+            "tcp": 1
+        },
+        "sq_most_active_protocols": {
+            "udp": 3
+        },
+        "sq_connection_count_diff": 4,
+        "sq_relative_queue_length": 1.0273972602739727,
+        "sq_relative_connection_queue_length": 4.7368421052631575,
+        "sq_relative_mean_conn_queue_length": 1.1842105263157894,
+        "sq_relative_median_conn_queue_length": 4.7368421052631575,
+        "sq_relative_connection_count": 0.6666666666666666,
+        "sq_relative_priority": 1.0273972602739727,
+        "sq_relative_host_queue_length": 1.5789473684210527
+    },
+    "1681725786.536857-1681725796.536857 + tcp": {
+        "sq_identifier": "tcp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 51,
+        "sq_priority": 0.2328767123287671,
+        "sq_popped_pkts": 51,
+        "sq_relative_queue_length": 1.1643835616438356,
+        "sq_relative_priority": 1.1643835616438356,
+        "sq_relative_protocol_queue_length": 1.2592592592592593
+    },
+    "1681725786.536857-1681725796.536857 + udp": {
+        "sq_identifier": "udp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 30,
+        "sq_priority": 0.136986301369863,
+        "sq_popped_pkts": 30,
+        "sq_relative_queue_length": 0.6849315068493151,
+        "sq_relative_priority": 0.6849315068493151,
+        "sq_relative_protocol_queue_length": 0.7407407407407407
+    },
+    "1681725786.536857-1681725796.536857 + universal": {
+        "sq_identifier": "universal",
+        "sq_host_or_protocol_queue": "universal",
+        "sq_queue_length": 81,
+        "sq_priority": 0.3698630136986301,
+        "sq_popped_pkts": 81,
+        "sq_relative_queue_length": 1.8493150684931507,
+        "sq_relative_priority": 1.8493150684931507
+    }
+},
+{
+    "1681725796.536857-1681725806.536857": {
+        "gq_cq_connection_queues_length_mean": 0,
+        "gq_cq_connection_queues_length_median": 0,
+        "gq_cq_connection_queues_length_sum_iteration": 0,
+        "gq_protocol_queue_distribution_overall_percent": {
+            "udp": 100.0
+        },
+        "gq_protocol_distribution_l4_below_percent": {
+            "udp": 100.0
+        },
+        "gq_protocol_distribution_l5_plus_percent": {},
+        "gq_shortest_queue": {
+            "udp": 27
+        },
+        "gq_longest_queue": {
+            "udp": 27
+        },
+        "gq_mean_protocol_queue_length": 27,
+        "gq_protocol_queue_length_variance": 0,
+        "gq_protocol_queue_length_entropy": 0.0,
+        "gq_median_protocol_queue_length": 27,
+        "gq_mean_host_queue_length": 0,
+        "gq_median_host_queue_length": 0,
+        "gq_host_queue_length_variance": 0,
+        "gq_host_queue_length_entropy": 0.0,
+        "gq_most_active_host_based_on_pkts": null,
+        "gq_mean_queue_length": 30.5,
+        "gq_median_queue_length": 30.5,
+        "gq_active_router_count": 2,
+        "gq_popped_pkts_iteration": 61,
+        "gq_popped_pkts_cumulative": 280,
+        "gq_total_cache_len": 14,
+        "gq_active_router_in_cache_count": 2,
+        "gq_host_count": 0,
+        "gq_protocol_queue_count": 1,
+        "gq_non_protocol_non_host_queues": 1,
+        "gq_protocol_queue_count_layer_4_below": 1,
+        "gq_protocol_queue_count_layer_5_plus": 0,
+        "gq_most_active_protocol_layer_4_below": "udp",
+        "gq_most_active_protocol_layer_5_plus": null,
+        "gq_mean_priority": 0.5,
+        "gq_median_priority": 0.5573770491803278,
+        "gq_highest_priority": {
+            "universal": 0.5573770491803278
+        },
+        "gq_lowest_priority": {
+            "udp": 0.4426229508196721
+        },
+        "gq_host_count_diff": -2,
+        "gq_protocol_queue_count_diff": -1,
+        "protocol_queue_count_layer_4_diff": 1,
+        "protocol_queue_count_layer_5_plus_diff": 0,
+        "gq_growth_rates": {
+            "universal": -47,
+            "udp": -3
+        },
+        "gq_growth_rates_percentage": {
+            "universal": -58.0246913580247,
+            "udp": -10.0
+        },
+        "gq_mean_growth_rate": -25,
+        "gq_median_growth_rate": -25.0
+    },
+    "1681725796.536857-1681725806.536857 + udp": {
+        "sq_identifier": "udp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 27,
+        "sq_priority": 0.4426229508196721,
+        "sq_popped_pkts": 27,
+        "sq_relative_queue_length": 0.8852459016393442,
+        "sq_relative_priority": 0.8852459016393442,
+        "sq_relative_protocol_queue_length": 1.0
+    },
+    "1681725796.536857-1681725806.536857 + universal": {
+        "sq_identifier": "universal",
+        "sq_host_or_protocol_queue": "universal",
+        "sq_queue_length": 34,
+        "sq_priority": 0.5573770491803278,
+        "sq_popped_pkts": 34,
+        "sq_relative_queue_length": 1.1147540983606556,
+        "sq_relative_priority": 1.1147540983606556
+    }
+},
+{
+    "1681725806.536857-1681725816.536857": {
+        "gq_most_active_host_based_on_conns": {
+            "192.168.1.147": 7
+        },
+        "gq_cq_connection_count_total": 7,
+        "gq_cq_connection_count_total_diff": 7,
+        "gq_cq_connection_queues_length_mean": 11,
+        "gq_cq_connection_queues_length_median": 3,
+        "gq_cq_connection_queues_length_sum_iteration": 77,
+        "gq_protocol_queue_distribution_overall_percent": {
+            "tcp": 80.36,
+            "udp": 19.64
+        },
+        "gq_protocol_distribution_l4_below_percent": {
+            "tcp": 80.36,
+            "udp": 19.64
+        },
+        "gq_protocol_distribution_l5_plus_percent": {},
+        "gq_shortest_queue": {
+            "udp": 22
+        },
+        "gq_longest_queue": {
+            "tcp": 90
+        },
+        "gq_mean_protocol_queue_length": 56,
+        "gq_protocol_queue_length_variance": 2312,
+        "gq_protocol_queue_length_entropy": 0.7147274731317893,
+        "gq_median_protocol_queue_length": 56.0,
+        "gq_mean_host_queue_length": 77,
+        "gq_median_host_queue_length": 77,
+        "gq_host_queue_length_variance": 0,
+        "gq_host_queue_length_entropy": 0.0,
+        "gq_most_active_host_based_on_pkts": {
+            "host": "192.168.1.147",
+            "packet_count": 77
+        },
+        "gq_mean_queue_length": 75.25,
+        "gq_median_queue_length": 83.5,
+        "gq_active_router_count": 4,
+        "gq_popped_pkts_iteration": 301,
+        "gq_popped_pkts_cumulative": 581,
+        "gq_total_cache_len": 17,
+        "gq_active_router_in_cache_count": 4,
+        "gq_host_count": 1,
+        "gq_protocol_queue_count": 2,
+        "gq_non_protocol_non_host_queues": 1,
+        "gq_protocol_queue_count_layer_4_below": 2,
+        "gq_protocol_queue_count_layer_5_plus": 0,
+        "gq_most_active_protocol_layer_4_below": "tcp",
+        "gq_most_active_protocol_layer_5_plus": null,
+        "gq_mean_priority": 0.25,
+        "gq_median_priority": 0.29900332225913623,
+        "gq_highest_priority": {
+            "universal": 0.37209302325581395
+        },
+        "gq_lowest_priority": {
+            "udp": 0.07308970099667775
+        },
+        "gq_host_count_diff": 1,
+        "gq_protocol_queue_count_diff": 1,
+        "protocol_queue_count_layer_4_diff": 2,
+        "protocol_queue_count_layer_5_plus_diff": 0,
+        "gq_growth_rates": {
+            "universal": 78,
+            "udp": -5,
+            "tcp": 0,
+            "192.168.1.147": 0
+        },
+        "gq_growth_rates_percentage": {
+            "universal": 229.41176470588235,
+            "udp": -18.51851851851852,
+            "tcp": 0,
+            "192.168.1.147": 0
+        },
+        "gq_mean_growth_rate": 18.25,
+        "gq_median_growth_rate": 0.0
+    },
+    "1681725806.536857-1681725816.536857 + 192.168.1.147": {
+        "sq_identifier": "192.168.1.147",
+        "sq_host_or_protocol_queue": "host",
+        "sq_queue_length": 77,
+        "sq_priority": 0.2558139534883721,
+        "sq_popped_pkts": 77,
+        "sq_cq_connection_queues_length_sum_iteration": 77,
+        "sq_cq_connection_queues_length_median": 3,
+        "sq_cq_connection_queues_length_mean": 11,
+        "sq_connection_count": 7,
+        "sq_connection_type_counts": {
+            "udp": 2,
+            "tcp": 5
+        },
+        "sq_most_active_protocols": {
+            "tcp": 5
+        },
+        "sq_connection_count_diff": 7,
+        "sq_relative_queue_length": 1.0232558139534884,
+        "sq_relative_connection_queue_length": 7.0,
+        "sq_relative_mean_conn_queue_length": 1.0,
+        "sq_relative_median_conn_queue_length": 7.0,
+        "sq_relative_connection_count": 1.0,
+        "sq_relative_priority": 1.0232558139534884,
+        "sq_relative_host_queue_length": 1.0
+    },
+    "1681725806.536857-1681725816.536857 + tcp": {
+        "sq_identifier": "tcp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 90,
+        "sq_priority": 0.29900332225913623,
+        "sq_popped_pkts": 90,
+        "sq_relative_queue_length": 1.196013289036545,
+        "sq_relative_priority": 1.196013289036545,
+        "sq_relative_protocol_queue_length": 1.6071428571428572
+    },
+    "1681725806.536857-1681725816.536857 + udp": {
+        "sq_identifier": "udp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 22,
+        "sq_priority": 0.07308970099667775,
+        "sq_popped_pkts": 22,
+        "sq_relative_queue_length": 0.292358803986711,
+        "sq_relative_priority": 0.292358803986711,
+        "sq_relative_protocol_queue_length": 0.39285714285714285
+    },
+    "1681725806.536857-1681725816.536857 + universal": {
+        "sq_identifier": "universal",
+        "sq_host_or_protocol_queue": "universal",
+        "sq_queue_length": 112,
+        "sq_priority": 0.37209302325581395,
+        "sq_popped_pkts": 112,
+        "sq_relative_queue_length": 1.4883720930232558,
+        "sq_relative_priority": 1.4883720930232558
+    }
+},
+{
+    "1681725816.536857-1681725826.536857": {
+        "gq_most_active_host_based_on_conns": {
+            "192.168.1.147": 4
+        },
+        "gq_cq_connection_count_total": 4,
+        "gq_cq_connection_count_total_diff": -3,
+        "gq_cq_connection_queues_length_mean": 3.5,
+        "gq_cq_connection_queues_length_median": 2.5,
+        "gq_cq_connection_queues_length_sum_iteration": 14,
+        "gq_protocol_queue_distribution_overall_percent": {
+            "tcp": 60.87,
+            "udp": 39.13
+        },
+        "gq_protocol_distribution_l4_below_percent": {
+            "tcp": 60.87,
+            "udp": 39.13
+        },
+        "gq_protocol_distribution_l5_plus_percent": {},
+        "gq_shortest_queue": {
+            "192.168.1.147": 14
+        },
+        "gq_longest_queue": {
+            "tcp": 28
+        },
+        "gq_mean_protocol_queue_length": 23,
+        "gq_protocol_queue_length_variance": 50,
+        "gq_protocol_queue_length_entropy": 0.9656361333706097,
+        "gq_median_protocol_queue_length": 23.0,
+        "gq_mean_host_queue_length": 14,
+        "gq_median_host_queue_length": 14,
+        "gq_host_queue_length_variance": 0,
+        "gq_host_queue_length_entropy": 0.0,
+        "gq_most_active_host_based_on_pkts": {
+            "host": "192.168.1.147",
+            "packet_count": 14
+        },
+        "gq_mean_queue_length": 26.5,
+        "gq_median_queue_length": 23.0,
+        "gq_active_router_count": 4,
+        "gq_popped_pkts_iteration": 106,
+        "gq_popped_pkts_cumulative": 687,
+        "gq_total_cache_len": 14,
+        "gq_active_router_in_cache_count": 4,
+        "gq_host_count": 1,
+        "gq_protocol_queue_count": 2,
+        "gq_non_protocol_non_host_queues": 1,
+        "gq_protocol_queue_count_layer_4_below": 2,
+        "gq_protocol_queue_count_layer_5_plus": 0,
+        "gq_most_active_protocol_layer_4_below": "tcp",
+        "gq_most_active_protocol_layer_5_plus": null,
+        "gq_mean_priority": 0.25,
+        "gq_median_priority": 0.2641509433962264,
+        "gq_highest_priority": {
+            "universal": 0.4339622641509434
+        },
+        "gq_lowest_priority": {
+            "192.168.1.147": 0.1320754716981132
+        },
+        "gq_host_count_diff": 0,
+        "gq_protocol_queue_count_diff": 0,
+        "protocol_queue_count_layer_4_diff": 2,
+        "protocol_queue_count_layer_5_plus_diff": 0,
+        "gq_growth_rates": {
+            "universal": -66,
+            "udp": -4,
+            "tcp": -62,
+            "192.168.1.147": -63
+        },
+        "gq_growth_rates_percentage": {
+            "universal": -58.92857142857143,
+            "udp": -18.181818181818183,
+            "tcp": -68.88888888888889,
+            "192.168.1.147": -81.81818181818183
+        },
+        "gq_mean_growth_rate": -48.75,
+        "gq_median_growth_rate": -62.5
+    },
+    "1681725816.536857-1681725826.536857 + 192.168.1.147": {
+        "sq_identifier": "192.168.1.147",
+        "sq_host_or_protocol_queue": "host",
+        "sq_queue_length": 14,
+        "sq_priority": 0.1320754716981132,
+        "sq_popped_pkts": 14,
+        "sq_cq_connection_queues_length_sum_iteration": 14,
+        "sq_cq_connection_queues_length_median": 2.5,
+        "sq_cq_connection_queues_length_mean": 3.5,
+        "sq_connection_count": 4,
+        "sq_connection_type_counts": {
+            "tcp": 4
+        },
+        "sq_most_active_protocols": {
+            "tcp": 4
+        },
+        "sq_connection_count_diff": -3,
+        "sq_relative_queue_length": 0.5283018867924528,
+        "sq_relative_connection_queue_length": 4.0,
+        "sq_relative_mean_conn_queue_length": 1.0,
+        "sq_relative_median_conn_queue_length": 4.0,
+        "sq_relative_connection_count": 1.0,
+        "sq_relative_priority": 0.5283018867924528,
+        "sq_relative_host_queue_length": 1.0
+    },
+    "1681725816.536857-1681725826.536857 + tcp": {
+        "sq_identifier": "tcp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 28,
+        "sq_priority": 0.2641509433962264,
+        "sq_popped_pkts": 28,
+        "sq_relative_queue_length": 1.0566037735849056,
+        "sq_relative_priority": 1.0566037735849056,
+        "sq_relative_protocol_queue_length": 1.2173913043478262
+    },
+    "1681725816.536857-1681725826.536857 + udp": {
+        "sq_identifier": "udp",
+        "sq_host_or_protocol_queue": "protocol",
+        "sq_queue_length": 18,
+        "sq_priority": 0.16981132075471697,
+        "sq_popped_pkts": 18,
+        "sq_relative_queue_length": 0.6792452830188679,
+        "sq_relative_priority": 0.6792452830188679,
+        "sq_relative_protocol_queue_length": 0.782608695652174
+    },
+    "1681725816.536857-1681725826.536857 + universal": {
+        "sq_identifier": "universal",
+        "sq_host_or_protocol_queue": "universal",
+        "sq_queue_length": 46,
+        "sq_priority": 0.4339622641509434,
+        "sq_popped_pkts": 46,
+        "sq_relative_queue_length": 1.7358490566037736,
+        "sq_relative_priority": 1.7358490566037736
+    }
+}
+]

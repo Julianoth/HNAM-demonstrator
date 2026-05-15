@@ -1,0 +1,23 @@
+{
+  "s1_features": [
+	"gq_mean_queue_length",
+	"gq_median_queue_length",
+	"gq_mean_growth_rate",
+	"gq_median_growth_rate",
+	"gq_popped_pkts_iteration",
+	"gq_popped_pkts_cumulative",
+	"gq_host_count",
+	"gq_host_count_diff",
+	"gq_mean_host_queue_length",
+	"gq_median_host_queue_length",
+	"gq_host_queue_length_variance",
+	"gq_host_queue_length_entropy",
+	"gq_mean_protocol_queue_length",
+	"gq_protocol_queue_length_variance",
+	"gq_protocol_queue_length_entropy",
+	"gq_protocol_queue_count",
+	"gq_protocol_queue_count_diff",
+	"gq_median_protocol_queue_length",
+	"gq_protocol_queue_count_layer_4_below"
+  ]
+}

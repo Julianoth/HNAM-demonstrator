@@ -1,0 +1,9 @@
+{
+  "input_dim": 17,
+  "hidden_dims": [
+    195
+  ],
+  "bottleneck_dim": 54,
+  "activation": "leaky_relu",
+  "threshold_mse": 0.007176266554743058
+}

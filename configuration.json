@@ -1,0 +1,13 @@
+{
+    "internal_network_address": "192.168.1.0/24",
+    "loglevel": 1,
+    "logtostdout": true,
+    "logformat": "",
+    "min_packet_count": 10,
+    "analysis_window_shift_in_seconds": 2,
+    "analysis_window_in_seconds": 10,
+    "total_window_in_seconds": 30,
+    "live_capture": false,
+    "ts_capture": "True",
+    "sorted_queuestats": false
+}

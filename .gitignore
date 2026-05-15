@@ -1,0 +1,95 @@
+# Project-specific
+#configuration.json
+data/normal_8.pcap
+pcap_import_real_time/data/*
+profiler/
+queueStats/QueueStats.md
+tests/test_data/*
+DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+wheelhouse/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.ENV/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.VSCodeCounter/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment and secret files
+.env
+.env.*
+envrc
+secret*.json
+credentials.json
+
+# Logs
+logs/
+*.log
+
+# Databases
+*.sqlite3
+*.db
